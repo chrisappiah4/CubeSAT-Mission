@@ -1,2 +1,3 @@
 # CubeSAT-Mission
-CubeSat Attitude Determination with Multiplicative Extended Kalman Filter(MEKF)
+CubeSat Attitude Determination with Multiplicative Extended Kalman Filter(MEKF).
+This high-fidelity 3U CubeSat GNC simulation utilizes University of Colorado Boulder's astrodynamics framework, Basilisk, and MATLAB/Simulink to implement and validate an MRP-based Multiplicative Extended Kalman Filter (MEKF) for attitude determination. The project features realistic sensor modeling, including ADIS16495-class MEMS gyros, and simulates a detumble-to-sun-pointing maneuver with reaction wheels and magnetorquers. The methodology and results are cross-checked using NASA's General Mission Analysis Tool (GMAT). 
